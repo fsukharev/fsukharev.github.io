@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="referrer" content="no-referrer">
+<meta name="description" content="SuppAgent finds the bug behind a support ticket, checks the contract and asks a person to decide.">
+<title>SuppAgent demo</title>
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<style>
+* { box-sizing: border-box; margin: 0; }
+body { font: 18px/1.5 "Helvetica Neue", Arial, sans-serif; color: #123d36; background: #d1dcd1; }
+header, main { max-width: 1120px; margin: 0 auto; padding: 0 24px; }
+header { display: flex; align-items: center; gap: 10px; padding-top: 22px; font-weight: 700; font-size: 22px; }
+header img { width: 32px; height: 32px; }
+main { padding-bottom: 48px; }
+h1 { margin-top: 32px; max-width: 20em; font: 600 clamp(32px, 4.6vw, 50px)/1.1 Georgia, serif; letter-spacing: -.02em; text-wrap: balance; }
+.lead { margin-top: 16px; max-width: 40em; font-size: 20px; }
+.go { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 22px; margin: 26px 0 32px; }
+.button { padding: 14px 28px; border-radius: 5px; background: #ad351e; color: #fff; font-weight: 700; font-size: 20px; text-decoration: none; }
+.button:hover { background: #97290f; }
+:focus-visible { outline: 4px solid #b9500e; outline-offset: 4px; }
+.shot { display: block; width: 100%; height: auto; border: 1px solid #143d3640; border-radius: 6px; box-shadow: 0 12px 32px -10px #2e403166; }
+h2 { margin: 40px 0 12px; font: 600 28px/1.2 Georgia, serif; }
+ol { max-width: 42em; padding-left: 1.3em; }
+li + li { margin-top: 8px; }
+.note { margin-top: 28px; max-width: 42em; }
+</style>
+</head>
+<body>
+<header><img src="icon.svg" alt="">SuppAgent</header>
+<main>
+  <h1>A low-priority bug can block a USD 2,000,000 renewal</h1>
+  <p class="lead">SuppAgent finds the bug behind a support ticket, checks what the customer’s contract is worth and asks a person to decide.</p>
+  <p class="go"><a class="button" href="https://hui2887.hostkey.in:8443/">Open the demo</a> <span>No sign-in. Best on a laptop.</span></p>
+  <img class="shot" src="board.webp" width="1440" height="900" alt="The SuppAgent tab: two support tickets are tied to bug BUG-1401, to a USD 2,000,000 contract and to an envelope waiting for Omar, Head of Support. The proposed priority change is P4 to P1.">
+  <h2>Try it in three steps</h2>
+  <ol>
+    <li><b>Receive a ticket.</b> In Support Desk, a customer writes for the second time in two days.</li>
+    <li><b>Watch the agent work.</b> On the SuppAgent tab, the ticket is tied to its bug and to the contract.</li>
+    <li><b>Decide as Omar, Head of Support.</b> In Mail, open the request and approve, edit or reject it. The bug changes only after you confirm.</li>
+  </ol>
+  <p class="note">The support desk, the bug tracker and the CRM are simulated, and all data is made up. The story and the ready test tickets use recorded replies of the model; the rest of the agent runs as you watch.</p>
+</main>
+</body>
+</html>
